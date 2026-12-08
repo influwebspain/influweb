@@ -6,7 +6,45 @@
   <title>Influweb · Webs, marketing y automatización con IA para negocios</title>
   <meta name="description" content="Influweb diseña webs que captan clientes, gestiona tus redes y anuncios y automatiza tu negocio con IA. Propuesta y precio orientativo en 24 h." />
   <meta name="theme-color" content="#0a0e17" />
+  <link rel="canonical" href="https://influweb.es/" />
   <link rel="icon" href="./kit-grafico-influweb/assets/icon-growth.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Influweb" />
+  <meta property="og:url" content="https://influweb.es/" />
+  <meta property="og:title" content="Influweb · Webs, marketing y automatización con IA para negocios" />
+  <meta property="og:description" content="Webs que captan clientes, redes, anuncios y automatización con IA. Propuesta y precio orientativo en 24 h." />
+  <meta property="og:image" content="https://influweb.es/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Influweb",
+    "url": "https://influweb.es/",
+    "logo": "https://influweb.es/kit-grafico-influweb/assets/logo-influweb-light.svg",
+    "image": "https://influweb.es/og-image.png",
+    "email": "info@influweb.es",
+    "description": "Diseño web, redes sociales, publicidad, SEO y automatización con IA para negocios.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Valencia", "addressCountry": "ES" },
+    "areaServed": "ES",
+    "priceRange": "€€",
+    "knowsLanguage": "es",
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diseño web y landing pages" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Redes sociales y contenido" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automatización e IA" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Publicidad y SEO" } }
+    ]
+  }
+  </script>
+  <script src="./analytics.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -252,10 +290,14 @@
 
         <form class="card form" id="form" novalidate>
           <h3>¿Cuánto costaría lo tuyo?</h3>
-          <p class="muted">Cuéntanoslo en un minuto. Se abrirá <span id="form-canal">WhatsApp</span> con tu mensaje ya escrito: solo tienes que darle a enviar.</p>
+          <p class="muted">Cuéntanoslo en un minuto y en menos de 24 h te mandamos una propuesta, gratis.</p>
           <label>Nombre
             <input name="nombre" autocomplete="name" required />
           </label>
+          <label>Tu email o teléfono
+            <input name="contacto" autocomplete="email" inputmode="email" required />
+          </label>
+          <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <label>¿De qué se trata?
             <select name="tipo">
               <option>Web o landing page</option>
@@ -269,7 +311,11 @@
             <textarea name="mensaje" rows="4" placeholder="Ej.: quiero que la gente pueda pedir cita desde Instagram sin tener que contestar yo"></textarea>
           </label>
           <button class="btn btn-primary" type="submit">Quiero saber cuánto costaría</button>
-          <p class="form-error" id="form-error" role="alert" hidden>Escribe tu nombre para continuar.</p>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <div class="form-ok" id="form-ok" tabindex="-1" role="status" hidden>
+            <strong>¡Recibido!</strong>
+            <p>Te contestamos en menos de 24 horas con una propuesta y un precio orientativo.</p>
+          </div>
           <p class="legal">Sin compromiso: si no encaja, te lo decimos. Responsable: Rafael Carcel Ridaura (Influweb). Usamos tus datos solo para contestarte y puedes pedirnos que los borremos cuando quieras. Más en la <a href="./privacidad/">política de privacidad</a> y el <a href="./aviso-legal/">aviso legal</a>.</p>
         </form>
       </div>
@@ -287,6 +333,7 @@
         <a href="#contacto">Contacto</a>
         <a href="./aviso-legal/">Aviso legal</a>
         <a href="./privacidad/">Privacidad</a>
+        <button type="button" class="link-btn" data-cookies-abrir hidden>Cookies</button>
       </nav>
       <p class="muted">© <span id="year"></span> Influweb. Todos los derechos reservados.</p>
     </div>

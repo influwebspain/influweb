@@ -11,6 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css" />
+  <script src="../analytics.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
   <header class="nav scrolled">
@@ -35,12 +37,13 @@
     </p>
 
     <h2>2. Datos que tratamos</h2>
-    <p>Esta web no guarda ningún dato por sí misma. El formulario de contacto prepara un mensaje que envías tú desde tu correo o desde WhatsApp. Si nos escribes, tratamos:</p>
+    <p>Si nos escribes por el formulario, por email o por WhatsApp, tratamos:</p>
     <ul>
       <li>Tu nombre.</li>
-      <li>Tu dirección de email o tu número de teléfono, según el medio por el que nos escribas.</li>
+      <li>Tu dirección de email o tu número de teléfono.</li>
       <li>El contenido de tu mensaje y el tipo de servicio que te interesa.</li>
     </ul>
+    <p>Además, medimos de forma anónima cómo se usa la web y, solo si lo aceptas, con cookies de medición (ver apartado 8).</p>
 
     <h2>3. Para qué los usamos</h2>
     <ul>
@@ -55,14 +58,30 @@
     <p>El tiempo necesario para atender tu consulta y, si nos contratas, los plazos que marca la normativa fiscal. Puedes pedir que los borremos en cualquier momento.</p>
 
     <h2>6. Destinatarios</h2>
-    <p>No cedemos tus datos a terceros salvo obligación legal. Los mensajes llegan a través de nuestro proveedor de correo electrónico o de WhatsApp (Meta), según el medio que elijas.</p>
+    <p>No cedemos tus datos a terceros salvo obligación legal. Para prestar el servicio usamos estos proveedores, que actúan como encargados del tratamiento:</p>
+    <ul>
+      <li><strong>Web3Forms</strong>: recibe los datos del formulario y nos los reenvía por email.</li>
+      <li><strong>Vercel</strong>: aloja la web y nos da estadísticas de visitas anónimas.</li>
+      <li><strong>Meta (WhatsApp)</strong>: si eliges escribirnos por WhatsApp.</li>
+      <li><strong>Google</strong> y <strong>Microsoft</strong>: solo si aceptas las cookies de medición (ver apartado 8).</li>
+    </ul>
+    <p>Algunos de estos proveedores están en Estados Unidos; las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo de la Comisión Europea.</p>
 
     <h2>7. Tus derechos</h2>
     <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, portabilidad, oposición y limitación del tratamiento escribiendo a <a href="mailto:info@influweb.es">info@influweb.es</a>.</p>
     <p>Si consideras que el tratamiento de tus datos no es adecuado, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
 
-    <h2>8. Cookies</h2>
-    <p>Esta web no usa cookies ni herramientas de analítica o publicidad. Las tipografías se cargan desde Google Fonts, por lo que tu navegador se conecta a servidores de Google para descargarlas; Google no instala cookies por ello.</p>
+    <h2 id="cookies">8. Cookies y medición</h2>
+    <p><strong>Sin cookies (siempre activo):</strong> usamos Vercel Web Analytics para contar visitas, páginas vistas, de dónde llegan y el tipo de dispositivo. No usa cookies ni guarda tu dirección IP, y no permite identificarte. Base legal: interés legítimo en mejorar la web (art. 6.1.f RGPD).</p>
+    <p><strong>Con cookies (solo si pulsas «Aceptar»):</strong> por defecto no se instala ninguna cookie de medición. Si las aceptas, se activan:</p>
+    <ul>
+      <li><strong>Google Analytics 4</strong> (Google Ireland Ltd.): cómo se navega por la web, qué botones se pulsan y si se envía el formulario. Cookies <code>_ga</code> y <code>_ga_*</code>, hasta 2 años.</li>
+      <li><strong>Google Ads</strong> (Google Ireland Ltd.): saber si quien nos contacta llegó desde un anuncio. Cookies <code>_gcl_*</code>, hasta 90 días.</li>
+      <li><strong>Microsoft Clarity</strong> (Microsoft Ireland): mapas de calor y grabaciones anónimas de la navegación, sin el texto que escribes en los formularios. Cookies <code>_clck</code> y <code>_clsk</code>, hasta 1 año.</li>
+    </ul>
+    <p>Usamos el modo de consentimiento de Google: si rechazas las cookies, no se carga ninguna de estas herramientas y la web funciona exactamente igual. Tu elección se guarda en el almacenamiento local de tu navegador (<code>influweb-cookies</code>) para no volver a preguntarte. Puedes cambiarla cuando quieras desde el enlace «Cookies» del pie de página.</p>
+    <p>Las tipografías se cargan desde Google Fonts, por lo que tu navegador se conecta a servidores de Google para descargarlas; no se instalan cookies por ello.</p>
+    <p>Más información en la <a href="https://policies.google.com/privacy" rel="noopener">política de privacidad de Google</a> y en la <a href="https://privacy.microsoft.com/es-es/privacystatement" rel="noopener">de Microsoft</a>.</p>
 
     <p><a href="../">← Volver al inicio</a></p>
   </main>
@@ -73,6 +92,7 @@
       <nav aria-label="Legal">
         <a href="../aviso-legal/">Aviso legal</a>
         <a href="../privacidad/">Política de privacidad</a>
+        <button type="button" class="link-btn" data-cookies-abrir hidden>Cookies</button>
       </nav>
     </div>
   </footer>

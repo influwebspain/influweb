@@ -1,12 +1,18 @@
 // Datos de contacto: rellénalos aquí y se aplican a toda la web.
 // whatsapp: número con prefijo de país y sin espacios ni "+".
 // whatsappActivo: ponlo a true cuando el número esté operativo; mientras tanto
-// se ocultan los botones de WhatsApp y el formulario se envía por email.
+// se ocultan los botones de WhatsApp.
+// web3forms: clave de acceso de web3forms.com. Con ella, el formulario llega a
+// tu email sin que el visitante tenga que enviar nada; sin ella, se abre su
+// correo (o WhatsApp) con el mensaje ya escrito.
 const CONTACTO = {
   whatsapp: '34711546147',
   whatsappActivo: false,
   email: 'info@influweb.es',
+  web3forms: '',
 };
+
+const medir = (evento, datos) => window.medir?.(evento, datos);
 
 document.documentElement.classList.add('js');
 
@@ -20,12 +26,19 @@ document.querySelectorAll('[data-whatsapp]').forEach((a) => {
   a.rel = 'noopener';
 });
 
-if (!conWhatsapp) document.getElementById('form-canal').textContent = 'tu correo';
-
 document.querySelectorAll('[data-email]').forEach((a) => {
   if (!CONTACTO.email) return;
   a.href = `mailto:${CONTACTO.email}`;
   a.textContent = CONTACTO.email;
+});
+
+// Clics en botones de llamada a la acción y en los contactos directos
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a');
+  if (!a) return;
+  if (a.matches('[data-whatsapp]')) medir('contact', { method: 'whatsapp' });
+  else if (a.matches('[data-email]')) medir('contact', { method: 'email' });
+  else if (a.classList.contains('btn')) medir('cta_click', { texto: a.textContent.trim(), destino: a.getAttribute('href') });
 });
 
 // Menú móvil
@@ -54,35 +67,80 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.15 });
 document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
-// Formulario: abre WhatsApp con el mensaje ya escrito
+// Formulario de contacto
 const form = document.getElementById('form');
 const error = document.getElementById('form-error');
-form.addEventListener('submit', (e) => {
+const ok = document.getElementById('form-ok');
+const boton = form.querySelector('button[type="submit"]');
+let empezado = false;
+
+form.addEventListener('input', () => {
+  if (empezado) return;
+  empezado = true;
+  medir('form_start');
+});
+
+const fallo = (texto, campo) => {
+  error.textContent = texto;
+  error.hidden = false;
+  campo?.focus();
+};
+
+const abrirCanal = (texto) => {
+  if (conWhatsapp) window.open(waLink(texto), '_blank', 'noopener');
+  else window.location.href = `mailto:${CONTACTO.email}?subject=${encodeURIComponent('Propuesta Influweb')}&body=${encodeURIComponent(texto)}`;
+};
+
+form.addEventListener('submit', async (e) => {
   e.preventDefault();
   const datos = new FormData(form);
+  if (datos.get('botcheck')) return;
   const nombre = String(datos.get('nombre') || '').trim();
-  if (!nombre) {
-    error.textContent = 'Escribe tu nombre para continuar.';
-    error.hidden = false;
-    form.elements.nombre.focus();
-    return;
+  const contacto = String(datos.get('contacto') || '').trim();
+  const mensaje = String(datos.get('mensaje') || '').trim();
+  const tipo = String(datos.get('tipo'));
+  if (!nombre) return fallo('Escribe tu nombre para continuar.', form.elements.nombre);
+  if (!/@|\d{9}/.test(contacto.replace(/[\s+-]/g, ''))) {
+    return fallo('Déjanos un email o un teléfono para poder contestarte.', form.elements.contacto);
   }
   error.hidden = true;
-  const mensaje = String(datos.get('mensaje') || '').trim();
+
   const texto = [
     `Hola, soy ${nombre}. Vengo de la web de Influweb.`,
-    `Me interesa: ${datos.get('tipo')}.`,
+    `Me interesa: ${tipo}.`,
     mensaje && `Lo que necesito: ${mensaje}`,
-    '¿Me decís cuánto costaría?',
+    `Mi contacto: ${contacto}`,
   ].filter(Boolean).join('\n');
 
-  if (conWhatsapp) {
-    window.open(waLink(texto), '_blank', 'noopener');
-  } else if (CONTACTO.email) {
-    window.location.href = `mailto:${CONTACTO.email}?subject=${encodeURIComponent('Propuesta Influweb')}&body=${encodeURIComponent(texto)}`;
-  } else {
-    error.textContent = 'El contacto aún no está configurado.';
-    error.hidden = false;
+  if (!CONTACTO.web3forms) {
+    medir('generate_lead', { servicio: tipo, canal: conWhatsapp ? 'whatsapp' : 'email' });
+    abrirCanal(texto);
+    return;
+  }
+
+  boton.disabled = true;
+  boton.textContent = 'Enviando…';
+  try {
+    const r = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        access_key: CONTACTO.web3forms,
+        subject: `Nuevo contacto web: ${nombre} (${tipo})`,
+        from_name: 'Web Influweb',
+        nombre, contacto, servicio: tipo, mensaje,
+        pagina: location.href,
+      }),
+    });
+    if (!r.ok) throw new Error(String(r.status));
+    medir('generate_lead', { servicio: tipo, canal: 'formulario' });
+    form.querySelectorAll('label, button, .muted, .legal').forEach((el) => { el.hidden = true; });
+    ok.hidden = false;
+    ok.focus();
+  } catch {
+    boton.disabled = false;
+    boton.textContent = 'Quiero saber cuánto costaría';
+    fallo(`No se ha podido enviar. Escríbenos a ${CONTACTO.email} y te contestamos igual.`);
   }
 });
 
