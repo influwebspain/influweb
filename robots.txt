@@ -1,4 +1,15 @@
+# Toda la web es pública. Los buscadores y los asistentes de IA pueden rastrearla.
 User-agent: *
+Allow: /
+
+# Buscadores de IA (para aparecer en sus respuestas)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 Sitemap: https://influweb.es/sitemap.xml

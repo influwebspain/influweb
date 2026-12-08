@@ -1,0 +1,16 @@
+# Influweb
+
+> Influweb es un equipo con base en Valencia (España) que trabaja en remoto con negocios de toda España. Ofrece diseño web y landing pages, redes sociales y contenido, automatización e IA, y publicidad y SEO. Da una propuesta con precio orientativo en menos de 24 horas, cierra el precio por escrito antes de empezar y cobra el 50 % al empezar y el 50 % cuando el trabajo funciona como se acordó.
+
+## Servicios
+
+- [Diseño web y landing pages](https://influweb.es/diseno-web/): webs y landings pensadas para captar clientes. Una landing con formulario y respuesta automática parte de 490 € + IVA (orientativo).
+- [Redes sociales y contenido](https://influweb.es/redes-sociales/): estrategia, creación y publicación de contenido, con informe mensual.
+- [Automatización e IA](https://influweb.es/automatizacion-ia/): automatización de tareas y chatbots con IA que derivan a una persona cuando no saben.
+- [Publicidad y SEO](https://influweb.es/publicidad-seo/): posicionamiento en Google y campañas en Google Ads y Meta, con medición de cada contacto.
+
+## Contacto
+
+- Web: https://influweb.es/
+- Email: info@influweb.es
+- Ubicación: Valencia (España), trabajo en remoto
