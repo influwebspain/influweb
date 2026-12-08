@@ -10,6 +10,8 @@ const CONTACTO = {
   whatsappActivo: false,
   email: 'info@influweb.es',
   web3forms: 'b4880f82-9102-40cc-8a1c-dcae11e53dc6',
+  // CRM privado: cada contacto se guarda también en el panel de gestión.
+  crm: 'https://influweb-panel.vercel.app/api/contacto',
 };
 
 const medir = (evento, datos) => window.medir?.(evento, datos);
@@ -86,6 +88,15 @@ const fallo = (texto, campo) => {
   campo?.focus();
 };
 
+// Guarda el contacto en el CRM. Si falla no se avisa al visitante: el correo es la vía principal.
+const guardarEnCrm = (registro) =>
+  fetch(CONTACTO.crm, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(registro),
+    keepalive: true,
+  }).then((r) => r.ok).catch(() => false);
+
 const abrirCanal = (texto) => {
   if (conWhatsapp) window.open(waLink(texto), '_blank', 'noopener');
   else window.location.href = `mailto:${CONTACTO.email}?subject=${encodeURIComponent('Propuesta Influweb')}&body=${encodeURIComponent(texto)}`;
@@ -112,7 +123,10 @@ form.addEventListener('submit', async (e) => {
     `Mi contacto: ${contacto}`,
   ].filter(Boolean).join('\n');
 
+  const registro = { nombre, contacto, servicio: tipo, mensaje, pagina: location.href };
+
   if (!CONTACTO.web3forms) {
+    guardarEnCrm(registro);
     medir('generate_lead', { servicio: tipo, canal: conWhatsapp ? 'whatsapp' : 'email' });
     abrirCanal(texto);
     return;
@@ -121,18 +135,22 @@ form.addEventListener('submit', async (e) => {
   boton.disabled = true;
   boton.textContent = 'Enviando…';
   try {
-    const r = await fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        access_key: CONTACTO.web3forms,
-        subject: `Nuevo contacto web: ${nombre} (${tipo})`,
-        from_name: 'Web Influweb',
-        nombre, contacto, servicio: tipo, mensaje,
-        pagina: location.href,
-      }),
-    });
-    if (!r.ok) throw new Error(String(r.status));
+    // Correo y CRM en paralelo: basta con que uno de los dos funcione para no perder el contacto.
+    const [r, enCrm] = await Promise.all([
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: CONTACTO.web3forms,
+          subject: `Nuevo contacto web: ${nombre} (${tipo})`,
+          from_name: 'Web Influweb',
+          nombre, contacto, servicio: tipo, mensaje,
+          pagina: location.href,
+        }),
+      }).catch(() => null),
+      guardarEnCrm(registro),
+    ]);
+    if (!(r && r.ok) && !enCrm) throw new Error('no enviado');
     medir('generate_lead', { servicio: tipo, canal: 'formulario' });
     form.querySelectorAll('label, button, .muted, .legal').forEach((el) => { el.hidden = true; });
     ok.hidden = false;
