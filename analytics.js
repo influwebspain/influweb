@@ -5,7 +5,7 @@ const MEDICION = {
   ga4: '',              // Google Analytics 4, p. ej. 'G-XXXXXXXXXX'
   googleAds: '',        // Google Ads, p. ej. 'AW-123456789'
   googleAdsLead: '',    // etiqueta de la conversión "contacto", p. ej. 'AbC-D_efG-h12_34-567'
-  clarity: '',          // Microsoft Clarity (mapas de calor), p. ej. 'abcd1234ef'
+  clarity: 'zpwq8nfbit',        // Microsoft Clarity (mapas de calor), p. ej. 'abcd1234ef'
 };
 
 (() => {
@@ -47,6 +47,7 @@ const MEDICION = {
     }
     if (MEDICION.clarity) {
       window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      window.clarity('consentv2', { ad_Storage: 'granted', analytics_Storage: 'granted' });
       script(`https://www.clarity.ms/tag/${MEDICION.clarity}`);
     }
   };
