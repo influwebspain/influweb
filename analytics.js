@@ -61,7 +61,7 @@ const MEDICION = {
 
   const banner = () => {
     if (document.getElementById('cookies')) return;
-    const raiz = document.querySelector('script[src$="analytics.js"]').getAttribute('src').replace('analytics.js', '');
+    const raiz = document.querySelector('script[src*="analytics.js"]').getAttribute('src').replace(/analytics\.js.*$/, '');
     const el = document.createElement('div');
     el.id = 'cookies';
     el.className = 'cookies';
