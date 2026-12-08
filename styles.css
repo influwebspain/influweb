@@ -225,6 +225,12 @@ p { margin: 0 0 1em; }
 .svc h1 { font-size: clamp(2rem, 4.6vw, 3rem); max-width: 20ch; margin-bottom: 18px; }
 .svc h2 { font-size: 1.5rem; max-width: none; margin: 2.2em 0 .6em; }
 .svc .lead { margin-bottom: 24px; }
+.about-hero { display: grid; grid-template-columns: 1.4fr .6fr; gap: 32px; align-items: center; }
+.about-card { display: grid; gap: 14px; justify-items: start; }
+.about-card img { background: #fff; border-radius: 16px; padding: 8px; }
+.about-card strong { color: var(--text); font-size: 1.1rem; }
+.about-card .tags { margin: 0; }
+@media (max-width: 760px) { .about-hero { grid-template-columns: 1fr; } }
 .crumbs { font-size: .88rem; color: var(--muted); margin-bottom: 22px; }
 .crumbs a { text-decoration: underline; text-underline-offset: 3px; }
 .list { padding-left: 22px; display: grid; gap: 8px; }
