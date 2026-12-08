@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Influweb · Webs, marketing y automatización con IA para negocios</title>
   <meta name="description" content="Influweb diseña webs que captan clientes, gestiona tus redes y anuncios y automatiza tu negocio con IA. Propuesta y precio orientativo en 24 h." />
-  <meta name="theme-color" content="#0a0e17" />
+  <meta name="theme-color" content="#070a18" />
   <link rel="canonical" href="https://influweb.es/" />
-  <link rel="icon" href="./kit-grafico-influweb/assets/icon-growth.svg" type="image/svg+xml" />
+  <link rel="icon" href="./kit-grafico-influweb/assets/icon-influweb.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
 
   <meta property="og:type" content="website" />
@@ -120,7 +120,7 @@
   <header class="nav" id="nav">
     <div class="container nav-inner">
       <a class="logo" href="#" aria-label="Influweb, inicio">
-        <img src="./kit-grafico-influweb/assets/logo-influweb-dark.svg" alt="Influweb" width="140" height="32" />
+        <img class="logo-icon" src="./kit-grafico-influweb/assets/icon-influweb.svg" alt="" width="34" height="34" /><span class="logo-text">Influ<b>web</b></span>
       </a>
       <nav class="nav-links" id="nav-links" aria-label="Principal">
         <a href="#servicios">Servicios</a>
@@ -153,33 +153,53 @@
             </a>
           </div>
 
+          <div class="proof">
+            <div><b>24 h</b><span>propuesta con precio</span></div>
+            <div><b>50 / 50</b><span>pago al empezar y al entregar</span></div>
+            <div><b>100 %</b><span>a tu nombre</span></div>
+            <div><b>Valencia</b><span>en remoto, para toda España</span></div>
+          </div>
+        </div>
+      </div>
+      <picture class="hero-bg">
+        <source media="(max-width: 760px)" srcset="./img/hero-movil.jpg" width="800" height="533" />
+        <img src="./img/hero-escritorio.jpg" alt="Escritorio de diseñador web con monitor panorámico, portátil y tableta mostrando diseños web" width="1600" height="686" fetchpriority="high" decoding="async" />
+      </picture>
+    </section>
+
+    <section class="strip" aria-label="Negocios con los que trabajamos">
+      <div class="container strip-in">
+        <span>Trabajamos con</span>
+        <b>Wazoo</b><b>Clínica Dental Incilex</b><b>Go Animación</b>
+      </div>
+    </section>
+
+    <!-- FLUJO -->
+    <section class="section" id="flujo">
+      <div class="container about">
+        <div>
+          <p class="eyebrow">Cómo funciona tu web</p>
+          <h2>De la visita al cliente, sin tocar nada</h2>
+          <p class="lead">Cada visita que llega a tu web tiene un camino claro: se mide de dónde viene, se guarda su contacto y se te avisa, sin que tengas que copiar nada. Es lo que montamos en cada proyecto.</p>
           <ul class="checks">
-            <li>Propuesta y precio orientativo en 24 h</li>
-            <li>Precio cerrado antes de empezar</li>
-            <li>Pagas la mitad al final, y solo si hace lo acordado</li>
+            <li>Cada contacto queda guardado y medido</li>
+            <li>El visitante recibe la confirmación al instante</li>
+            <li>Tú solo atiendes a quien ya quiere hablar</li>
           </ul>
         </div>
-
-        <div class="hero-visual" aria-label="Ejemplo de sistema que montamos">
-          <div class="team-chip">
-            <img src="./kit-grafico-influweb/assets/icon-growth.svg" alt="" width="40" height="40" />
-            <div><strong>Estudio Influweb</strong><span>Valencia · Trabajamos en remoto</span></div>
-            <i class="dot" aria-hidden="true"></i>
+        <div class="flow card" aria-label="Ejemplo de flujo de un contacto">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>influweb.es · ejemplo de panel</span></div>
+          <div class="flow-head">
+            <span>Flujo: visita → cliente</span>
+            <span class="tag">hoy · 09:00</span>
           </div>
-
-          <div class="flow card">
-            <div class="flow-head">
-              <span>Flujo: visita → cliente</span>
-              <span class="tag">hoy · 09:00</span>
-            </div>
-            <ol class="flow-steps">
-              <li><span class="t">09:00</span> Llega una visita desde Google o Instagram</li>
-              <li><span class="t">09:02</span> Deja sus datos en tu landing</li>
-              <li><span class="t">09:02</span> Recibe tu respuesta por WhatsApp al momento</li>
-              <li><span class="t">09:03</span> Queda guardada en tu CRM y te avisa a ti</li>
-            </ol>
-            <p class="flow-foot">Ejemplo de flujo automatizado, sin tocar nada. <a href="#contacto">Quiero uno así</a></p>
-          </div>
+          <ol class="flow-steps">
+            <li><span class="t">09:00</span> Llega una visita desde Google o Instagram</li>
+            <li><span class="t">09:02</span> Deja sus datos en tu landing</li>
+            <li><span class="t">09:02</span> Recibe la confirmación al instante</li>
+            <li><span class="t">09:03</span> Queda guardada en tu CRM y te avisa a ti</li>
+          </ol>
+          <p class="flow-foot">Ejemplo de flujo automatizado, sin tocar nada. <a href="#contacto">Quiero uno así</a></p>
         </div>
       </div>
     </section>
@@ -236,18 +256,21 @@
 
         <div class="clients">
           <a class="card client reveal" href="https://wazoo.es/" target="_blank" rel="noopener">
+            <img class="shot" src="./img/wazoo.jpg" alt="Captura de la web de Wazoo" width="800" height="464" loading="lazy" />
             <span class="client-tag">Cliente</span>
             <h3>Wazoo</h3>
             <p>Plataforma de alquiler de coches entre particulares en España. Llevamos toda la gestión de su web.</p>
             <span class="more">Ver wazoo.es →</span>
           </a>
           <a class="card client reveal" href="https://incilex.com/" target="_blank" rel="noopener">
+            <img class="shot" src="./img/incilex.jpg" alt="Captura de la web de la Clínica Dental Incilex" width="800" height="464" loading="lazy" />
             <span class="client-tag">Cliente</span>
             <h3>Clínica Dental Incilex</h3>
             <p>Clínica dental en Valencia. Llevamos toda la gestión de su web.</p>
             <span class="more">Ver incilex.com →</span>
           </a>
           <a class="card client reveal" href="https://goanimacion.com/" target="_blank" rel="noopener">
+            <img class="shot" src="./img/goanimacion.jpg" alt="Captura de la web de Go Animación" width="800" height="464" loading="lazy" />
             <span class="client-tag">Cliente</span>
             <h3>Go Animación</h3>
             <p>Animación turística y eventos. Web realizada por Influweb.</p>
@@ -432,7 +455,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <img src="./kit-grafico-influweb/assets/logo-influweb-dark.svg" alt="Influweb" width="120" height="28" />
+      <span class="logo logo-foot"><img class="logo-icon" src="./kit-grafico-influweb/assets/icon-influweb.svg" alt="" width="30" height="30" /><span class="logo-text">Influ<b>web</b></span></span>
       <nav aria-label="Pie de página">
         <a href="./diseno-web/">Diseño web</a>
         <a href="./redes-sociales/">Redes sociales</a>
