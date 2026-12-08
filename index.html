@@ -3,659 +3,293 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="INFLUWEB diseña y construye tu presencia digital: redes, textos, diseño gráfico y landing pages que convierten." />
-  <title>INFLUWEB — Landing Premium</title>
-
-  <!-- Fonts (fallbacks incluidos en styles.css) -->
+  <title>Influweb · Webs, marketing y automatización con IA para negocios</title>
+  <meta name="description" content="Influweb diseña webs que captan clientes, gestiona tus redes y anuncios y automatiza tu negocio con IA. Propuesta y precio orientativo en 24 h." />
+  <meta name="theme-color" content="#0a0e17" />
+  <link rel="icon" href="./kit-grafico-influweb/assets/icon-growth.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css" />
-  <meta name="theme-color" content="#0E100F" />
 </head>
 <body>
-  <a class="sr-only" href="#contenido">Saltar al contenido</a>
+  <a class="skip" href="#main">Ir al contenido</a>
 
-  <!-- NAVBAR -->
-  <header class="navbar" role="banner">
-    <div class="container">
-      <a class="navbar-logo" href="#">
-        INFLU<span>WEB</span>
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#" aria-label="Influweb, inicio">
+        <img src="./kit-grafico-influweb/assets/logo-influweb-dark.svg" alt="Influweb" width="140" height="32" />
       </a>
-
-      <nav class="navbar-links" aria-label="Navegación principal">
+      <nav class="nav-links" id="nav-links" aria-label="Principal">
         <a href="#servicios">Servicios</a>
-        <a href="#proyectos">Proyectos</a>
         <a href="#proceso">Proceso</a>
-        <a href="#contacto">Contacto</a>
-        <a class="navbar-cta" href="#cta" aria-label="Ir al formulario de contacto">Pedir propuesta</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-sm" href="#contacto">Propuesta gratis</a>
       </nav>
-
-      <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
-          <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
-          <line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
-        </svg>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- HERO -->
-  <main id="contenido">
+  <main id="main">
+    <!-- HERO -->
     <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div>
-            <div class="section-label">Marketing digital que se nota</div>
-            <h1>
-              Convertimos tu marca en una experiencia digital
-              <span class="text-secondary">rápida, moderna y orientada a resultados</span>.
-            </h1>
-            <p class="lead hero-subtitle">
-              Redes sociales, textos y contenido, diseño gráfico y landing pages premium.
-              Todo alineado con tu objetivo: más leads, más ventas y mejor presencia.
-            </p>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Webs, marketing y automatización con IA para negocios</p>
+          <h1>Tu negocio merece clientes que lleguen <span class="accent">solos</span>, no horas perdidas persiguiéndolos</h1>
+          <p class="lead">Creamos webs que convierten, movemos tus redes y anuncios, y automatizamos con IA lo repetitivo para que tú te centres en vender.</p>
 
-            <div class="hero-actions" id="cta">
-              <a class="btn-primary" href="#contacto">
-                <!-- icon check -->
-                <span class="icon icon-accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M20 6L9 17l-5-5" />
-                  </svg>
-                </span>
-                Conseguir mi propuesta
-              </a>
-              <a class="btn-secondary" href="#proyectos">
-                <!-- icon play -->
-                <span class="icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M8 5v14l12-7L8 5z" />
-                  </svg>
-                </span>
-                Ver casos reales
-              </a>
-            </div>
-
-            <div class="hero-guarantees" aria-label="Garantías">
-              <div class="guarantee-item">
-                <span class="icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M12 2v4" />
-                    <path d="M12 18v4" />
-                    <path d="M4.93 4.93l2.83 2.83" />
-                    <path d="M16.24 16.24l2.83 2.83" />
-                    <path d="M2 12h4" />
-                    <path d="M18 12h4" />
-                    <path d="M4.93 19.07l2.83-2.83" />
-                    <path d="M16.24 7.76l2.83-2.83" />
-                    <circle cx="12" cy="12" r="3.5" />
-                  </svg>
-                </span>
-                <span>Entregas claras, en tiempos reales</span>
-              </div>
-              <div class="guarantee-item">
-                <span class="icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M12 21s-7-4.35-7-11a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 6.65-7 11-7 11z" />
-                  </svg>
-                </span>
-                <span>Diseño con intención (no “solo bonito”)</span>
-              </div>
-              <div class="guarantee-item">
-                <span class="icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M4 4h16v16H4z" />
-                    <path d="M8 12h8" />
-                    <path d="M12 8v8" />
-                  </svg>
-                </span>
-                <span>Landing responsive y rápida</span>
-              </div>
-            </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contacto">Quiero más clientes</a>
+            <a class="btn btn-ghost" data-whatsapp href="#contacto">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg>
+              Hablar por WhatsApp
+            </a>
           </div>
 
-          <!-- Flow card + mockup -->
-          <div>
-            <div class="flow-card" aria-label="Mockup de plataforma">
-              <div class="flow-card-header">
-                <div class="flow-card-title">Dashboard • INFLUWEB</div>
-                <div class="flow-badge">Landing Premium</div>
-              </div>
+          <ul class="checks">
+            <li>Propuesta y precio orientativo en 24 h</li>
+            <li>Precio cerrado antes de empezar</li>
+            <li>Pagas la mitad al final, y solo si hace lo acordado</li>
+          </ul>
+        </div>
 
-              <div class="flow-rows" aria-label="Mockup con mejoras">
-                <div class="flow-row">
-                  <div class="flow-action">
-                    <span class="icon icon-accent" aria-hidden="true">
-                      <svg viewBox="0 0 24 24">
-                        <path d="M4 18V6" />
-                        <path d="M4 6h14" />
-                        <path d="M18 6l2 2v10H4" />
-                        <path d="M8 12h8" />
-                      </svg>
-                    </span>
-                    Mensajes que convierten
-                  </div>
-                  <div class="flow-time">+32% CTR</div>
-                </div>
-                <div class="flow-row">
-                  <div class="flow-action">
-                    <span class="icon icon-accent" aria-hidden="true">
-                      <svg viewBox="0 0 24 24">
-                        <path d="M4 19V5" />
-                        <path d="M4 5h16" />
-                        <path d="M8 9h8" />
-                        <path d="M8 13h6" />
-                      </svg>
-                    </span>
-                    Diseño + marca consistente
-                  </div>
-                  <div class="flow-time">-41% rebote</div>
-                </div>
-                <div class="flow-row">
-                  <div class="flow-action">
-                    <span class="icon icon-accent" aria-hidden="true">
-                      <svg viewBox="0 0 24 24">
-                        <path d="M12 2l4 8-4 12-4-12 4-8z" />
-                      </svg>
-                    </span>
-                    Landing rápida y mobile
-                  </div>
-                  <div class="flow-time">98/100</div>
-                </div>
-                <div class="flow-row">
-                  <div class="flow-action">
-                    <span class="icon icon-accent" aria-hidden="true">
-                      <svg viewBox="0 0 24 24">
-                        <path d="M3 12h6l2-6 2 12 2-6h4" />
-                      </svg>
-                    </span>
-                    Seguimiento de resultados
-                  </div>
-                  <div class="flow-time">+18% leads</div>
-                </div>
-              </div>
+        <div class="hero-visual" aria-label="Ejemplo de sistema que montamos">
+          <div class="team-chip">
+            <img src="./kit-grafico-influweb/assets/icon-growth.svg" alt="" width="40" height="40" />
+            <div><strong>Equipo Influweb</strong><span>[CIUDAD] · Agenda abierta este mes</span></div>
+            <i class="dot" aria-hidden="true"></i>
+          </div>
 
-              <div class="flow-comparison" aria-label="Comparativa">
-                <div class="comp-block manual">
-                  <div class="comp-label">Antes</div>
-                  <div class="comp-value">Landing genérica</div>
-                </div>
-                <div class="comp-block auto">
-                  <div class="comp-label">Ahora</div>
-                  <div class="comp-value">Estrategia + UX</div>
-                </div>
-              </div>
-
-              <div class="flow-disclaimer">
-                Mejora típica en proyectos optimizados: valores orientativos por vertical.
-              </div>
+          <div class="flow card">
+            <div class="flow-head">
+              <span>Flujo: visita → cliente</span>
+              <span class="tag">hoy · 09:00</span>
             </div>
+            <ol class="flow-steps">
+              <li><span class="t">09:00</span> Llega una visita desde Google o Instagram</li>
+              <li><span class="t">09:02</span> Deja sus datos en tu landing</li>
+              <li><span class="t">09:02</span> Recibe tu respuesta por WhatsApp al momento</li>
+              <li><span class="t">09:03</span> Queda guardada en tu CRM y te avisa a ti</li>
+            </ol>
+            <p class="flow-foot">Ejemplo de flujo automatizado, sin tocar nada. <a href="#contacto">Quiero uno así</a></p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section class="section" id="servicios" aria-label="Servicios">
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios">
       <div class="container">
-        <div class="section-label">Servicios INFLUWEB</div>
-        <h2>De la idea a la conversión (con diseño profesional)</h2>
-        <p class="lead" style="max-width: 70ch; margin-top: 10px;">
-          Creamos tu presencia digital con un enfoque integral: estrategia, creatividad y desarrollo para que todo funcione junto.
-        </p>
+        <p class="eyebrow">Servicios</p>
+        <h2>Menos trabajo manual, más clientes</h2>
+        <p class="lead narrow">Todo lo que necesita tu negocio para captar clientes en internet, hecho por un mismo equipo y conectado entre sí.</p>
 
-        <div class="benefits-grid" style="margin-top: 44px;">
-          <article class="benefit-card" data-tilt>
-            <div class="benefit-icon icon-wrapper" aria-hidden="true">
-              <span class="icon icon-accent">
-                <svg viewBox="0 0 24 24">
-                  <path d="M4 4h16v16H4z" />
-                  <path d="M7 15l3-3 3 3 4-6" />
-                </svg>
-              </span>
-            </div>
-            <h3>Redes sociales</h3>
-            <p>Calendarios, reels y piezas que mantienen la voz de marca y empujan al siguiente paso.</p>
-            <div class="benefit-proof">Contenido + consistencia + CTA</div>
+        <div class="grid-2">
+          <article class="card service reveal">
+            <img src="./kit-grafico-influweb/assets/icon-grid.svg" alt="" width="44" height="44" />
+            <h3>Diseño web y landing pages</h3>
+            <p>Webs rápidas que convierten visitas en clientes. Desde una landing que vende un servicio hasta la web completa de tu negocio, lista para móvil.</p>
+            <ul class="tags"><li>Landing pages</li><li>Webs corporativas</li><li>Tiendas online</li><li>Formularios</li></ul>
           </article>
 
-          <article class="benefit-card" data-tilt>
-            <div class="benefit-icon icon-wrapper" aria-hidden="true">
-              <span class="icon icon-accent">
-                <svg viewBox="0 0 24 24">
-                  <path d="M4 6h16" />
-                  <path d="M4 12h16" />
-                  <path d="M4 18h10" />
-                </svg>
-              </span>
-            </div>
-            <h3>Textos y contenido</h3>
-            <p>Copy para landing, anuncios y campañas. Claro, directo y con estructura que convierte.</p>
-            <div class="benefit-proof">Mensajes + estructura + claridad</div>
+          <article class="card service reveal">
+            <img src="./kit-grafico-influweb/assets/icon-signal.svg" alt="" width="44" height="44" />
+            <h3>Redes sociales y contenido</h3>
+            <p>Publicamos con constancia y con tu voz: calendario, reels, carruseles y textos que hacen que te recuerden y te escriban.</p>
+            <ul class="tags"><li>Instagram</li><li>TikTok</li><li>LinkedIn</li><li>Copywriting</li></ul>
           </article>
 
-          <article class="benefit-card" data-tilt>
-            <div class="benefit-icon icon-wrapper" aria-hidden="true">
-              <span class="icon icon-accent">
-                <svg viewBox="0 0 24 24">
-                  <path d="M12 2l9 5-9 5-9-5 9-5z" />
-                  <path d="M3 12l9 5 9-5" />
-                  <path d="M3 17l9 5 9-5" />
-                </svg>
-              </span>
-            </div>
-            <h3>Diseño gráfico</h3>
-            <p>Identidad visual y piezas digitales para que tu marca se vea premium en cualquier canal.</p>
-            <div class="benefit-proof">Marca consistente + estilo digital</div>
+          <article class="card service reveal">
+            <svg class="service-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 7V4M9 12h.01M15 12h.01M9 16h6"/></svg>
+            <h3>Automatización e IA</h3>
+            <p>Tus herramientas trabajan solas: respuestas por WhatsApp, chatbots que atienden a las 3 de la mañana, presupuestos, facturas y avisos sin copiar y pegar.</p>
+            <ul class="tags"><li>n8n</li><li>Make</li><li>Chatbots IA</li><li>WhatsApp Business</li></ul>
           </article>
 
-          <article class="benefit-card" data-tilt>
-            <div class="benefit-icon icon-wrapper" aria-hidden="true">
-              <span class="icon icon-accent">
-                <svg viewBox="0 0 24 24">
-                  <path d="M6 2h12l2 4v16H4V6l2-4z" />
-                  <path d="M8 10h8" />
-                  <path d="M8 14h6" />
-                </svg>
-              </span>
-            </div>
-            <h3>Web y landing pages</h3>
-            <p>Landing responsive y rápida con UX pensada para capturar leads y guiar la decisión.</p>
-            <div class="benefit-proof">UX + rendimiento + conversión</div>
-          </article>
-
-          <article class="benefit-card" data-tilt>
-            <div class="benefit-icon icon-wrapper" aria-hidden="true">
-              <span class="icon icon-accent">
-                <svg viewBox="0 0 24 24">
-                  <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" />
-                  <circle cx="12" cy="12" r="3" />
-                </svg>
-              </span>
-            </div>
-            <h3>Anuncios con enfoque</h3>
-            <p>Campañas que conectan creatividad con intención: menos ruido, más resultados.</p>
-            <div class="benefit-proof">Segmentación + mensajes + test</div>
-          </article>
-
-          <article class="benefit-card" data-tilt>
-            <div class="benefit-icon icon-wrapper" aria-hidden="true">
-              <span class="icon icon-accent">
-                <svg viewBox="0 0 24 24">
-                  <path d="M12 1v22" />
-                  <path d="M5 8a7 7 0 0 1 14 0" />
-                  <path d="M5 16a7 7 0 0 0 14 0" />
-                </svg>
-              </span>
-            </div>
-            <h3>Optimización continua</h3>
-            <p>Iteramos: aprendemos de datos, mejoramos copy/UX y ajustamos para escalar.</p>
-            <div class="benefit-proof">Aprendizaje + mejoras + ROI</div>
+          <article class="card service reveal">
+            <svg class="service-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M8.5 11l1.8 1.8 3.2-3.6"/></svg>
+            <h3>Publicidad y SEO</h3>
+            <p>Que te encuentren cuando te buscan. Campañas en Google y Meta con presupuesto controlado y posicionamiento para que tu web atraiga clientes cada mes.</p>
+            <ul class="tags"><li>Google Ads</li><li>Meta Ads</li><li>SEO local</li><li>Analítica</li></ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PROYECTOS -->
-    <section class="section" id="proyectos" aria-label="Proyectos reales">
+    <!-- PROCESO -->
+    <section class="section alt" id="proceso">
       <div class="container">
-        <div class="section-label">Proyectos</div>
-        <h2>Resultados medibles (no promesas vacías)</h2>
-        <p class="lead" style="max-width: 72ch; margin-top: 10px;">
-          Ejemplos de cómo se traduce una landing bien construida en métricas: CTR, conversión, tiempo en página.
-        </p>
+        <p class="eyebrow">Proceso</p>
+        <h2>De tu mensaje al proyecto funcionando</h2>
+        <p class="lead narrow">Sabes qué vas a recibir, cuándo y cuánto cuesta antes de pagar nada.</p>
 
-        <div class="process-steps" style="margin-top: 44px;">
-          <article class="step-card" data-reveal>
-            <span class="step-number">CASE 01</span>
-            <h3>Clínica [Brand A] • Landing + Ads</h3>
-            <p>
-              Rediseño de secciones, copy de intención y CTA visible.
-              <br><span class="mono" style="color: var(--color-accent);">+24% leads / -33% CAC</span>
-            </p>
-          </article>
-          <article class="step-card" data-reveal>
-            <span class="step-number">CASE 02</span>
-            <h3>Startup SaaS [Brand B] • Mensajes</h3>
-            <p>
-              Nueva jerarquía de beneficios, prueba social y explicación simplificada.
-              <br><span class="mono" style="color: var(--color-accent);">+18% conversión</span>
-            </p>
-          </article>
-          <article class="step-card" data-reveal>
-            <span class="step-number">CASE 03</span>
-            <h3>Academia [Brand C] • Contenido</h3>
-            <p>
-              Packs de reels y landing con ruta clara por etapas.
-              <br><span class="mono" style="color: var(--color-accent);">+31% CTR</span>
-            </p>
-          </article>
-          <article class="step-card" data-reveal>
-            <span class="step-number">CASE 04</span>
-            <h3>Agencia [Brand D] • UX + Performance</h3>
-            <p>
-              Ajuste de velocidad, micro-interacciones y mobile-first.
-              <br><span class="mono" style="color: var(--color-accent);">98/100 Lighthouse</span>
-            </p>
-          </article>
+        <ol class="steps">
+          <li class="card reveal">
+            <span class="step-time">24 h</span>
+            <h3>Propuesta en 24 h</h3>
+            <p>Nos cuentas qué necesitas (por el formulario o por WhatsApp) y en menos de 24 h te mandamos qué haríamos y un precio orientativo. Gratis y sin compromiso.</p>
+          </li>
+          <li class="card reveal">
+            <span class="step-time">30 min</span>
+            <h3>Llamada y precio cerrado</h3>
+            <p>Si encaja, cerramos en una llamada de 30 minutos el alcance, los plazos y el precio fijo. Pagas el 50 % para empezar.</p>
+          </li>
+          <li class="card reveal">
+            <span class="step-time">1-4 semanas</span>
+            <h3>Lo construimos</h3>
+            <p>Te enseñamos avances durante todo el proyecto. Tú sigues con tu negocio; de lo técnico nos encargamos nosotros.</p>
+          </li>
+          <li class="card reveal">
+            <span class="step-time">continuo</span>
+            <h3>Entrega y soporte</h3>
+            <p>Pagas el 50 % restante cuando lo ves funcionando. Te dejamos todo explicado y seguimos para ajustes después de la entrega.</p>
+          </li>
+        </ol>
+
+        <div class="guarantee reveal">
+          <svg class="i-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+          <p><strong>Garantía:</strong> precio cerrado antes de empezar. Pagas el 50 % al arrancar y el otro 50 % cuando lo tienes funcionando. Si en la entrega no hace lo que acordamos por escrito, no pagas el segundo 50 %.</p>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT / QUE CONSTRUYO -->
-    <section class="section" aria-label="Qué hacemos">
-      <div class="container">
-        <div class="section-label">Qué construimos</div>
-        <h2>Un sistema completo para que tu marketing funcione</h2>
+    <!-- NOSOTROS -->
+    <section class="section" id="nosotros">
+      <div class="container about">
+        <div>
+          <p class="eyebrow">Sobre nosotros</p>
+          <h2>Un equipo, todo tu marketing digital</h2>
+          <p>Muchos negocios tienen la web con una empresa, las redes con otra y las automatizaciones a medias. Nada se habla entre sí y nadie se hace responsable del resultado.</p>
+          <p>En Influweb lo juntamos todo: la web, el contenido, los anuncios y la automatización los diseña el mismo equipo, para que cada visita tenga un camino claro hasta convertirse en cliente.</p>
+          <p>Nuestro objetivo es simple: que tu negocio no dependa de que estés pendiente del móvil todo el día.</p>
+        </div>
+        <dl class="stats">
+          <div class="card"><dt>&lt; 24 h</dt><dd>para tener tu propuesta con precio orientativo</dd></div>
+          <div class="card"><dt>50 / 50</dt><dd>la mitad al empezar y el resto al verlo funcionar</dd></div>
+          <div class="card"><dt>4</dt><dd>áreas en un mismo equipo: web, redes, IA y anuncios</dd></div>
+          <div class="card"><dt>100 %</dt><dd>a tu nombre: dominio, cuentas y contenidos son tuyos</dd></div>
+        </dl>
+      </div>
+    </section>
 
-        <div class="builds-grid" style="margin-top: 44px;">
-          <div class="build-card">
-            <h3>
-              <span class="icon icon-accent" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 5h16v14H4z"/><path d="M8 9h8"/><path d="M8 13h6"/></svg>
-              </span>
-              Qué consigues
-            </h3>
-            <ul class="build-list">
-              <li>
-                <span class="icon icon-accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
-                </span>
-                Mensajes claros y posicionamiento consistente.
-              </li>
-              <li>
-                <span class="icon icon-accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
-                </span>
-                Landing con UX y velocidad optimizadas.
-              </li>
-              <li>
-                <span class="icon icon-accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
-                </span>
-                Contenido y diseño pensados para conversiones.
-              </li>
-            </ul>
-          </div>
-
-          <div class="build-card">
-            <h3>
-              <span class="icon icon-accent" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 2l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg>
-              </span>
-              Qué te llevas
-            </h3>
-            <ul class="build-list">
-              <li>
-                <span class="icon icon-accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
-                </span>
-                Entregables listos para escalar (plantillas + guía).
-              </li>
-              <li>
-                <span class="icon icon-accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
-                </span>
-                Estructura de campaña para testear y mejorar.
-              </li>
-              <li>
-                <span class="icon icon-accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
-                </span>
-                Roadmap de acciones (prioridades y siguientes pasos).
-              </li>
-            </ul>
-          </div>
+    <!-- FAQ -->
+    <section class="section alt" id="faq">
+      <div class="container faq-wrap">
+        <div>
+          <p class="eyebrow">FAQ</p>
+          <h2>Preguntas antes de dar el paso</h2>
+          <p class="lead">Si tu duda no está aquí, pregúntanosla directamente: te contesta quien va a hacer el trabajo, no un comercial.</p>
+          <a class="btn btn-ghost" href="#contacto">Hacer una pregunta</a>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>¿Cuánto cuesta un proyecto?</summary>
+            <p>Depende de lo que necesites, por eso no damos tarifas genéricas. Nos cuentas tu caso y en menos de 24 h te mandamos un precio orientativo. Antes de empezar lo cerramos por escrito: no hay sorpresas.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto tarda en estar funcionando?</summary>
+            <p>Una landing o una automatización sencilla suele estar en 1-2 semanas. Una web completa o un sistema con IA, entre 2 y 4 semanas. Te damos el plazo exacto en la propuesta.</p>
+          </details>
+          <details>
+            <summary>¿Necesito saber de tecnología?</summary>
+            <p>No. Te lo dejamos funcionando, con una explicación clara de cómo usarlo, y estamos para ajustes después de la entrega.</p>
+          </details>
+          <details>
+            <summary>¿Y si al entregarlo no hace lo que acordamos?</summary>
+            <p>No pagas el segundo 50 %. Lo que se acuerda queda por escrito antes de empezar, así los dos sabemos exactamente qué se entrega.</p>
+          </details>
+          <details>
+            <summary>¿Podéis trabajar con las herramientas que ya uso?</summary>
+            <p>Casi siempre sí: WhatsApp, Gmail, Google Sheets, tu CRM, tu tienda online, Instagram… Conectamos lo que ya tienes en lugar de obligarte a cambiar.</p>
+          </details>
+          <details>
+            <summary>¿La web y las cuentas son mías?</summary>
+            <p>Sí. El dominio, la web, las cuentas de anuncios y los contenidos quedan a tu nombre. No dependes de nosotros.</p>
+          </details>
+          <details>
+            <summary>¿Cómo empezamos?</summary>
+            <p>Rellena el formulario o escríbenos por WhatsApp contándonos qué necesitas. En menos de 24 h tienes la propuesta.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- PROCESS -->
-    <section class="section" id="proceso" aria-label="Proceso">
-      <div class="container">
-        <div class="section-label">Proceso</div>
-        <h2>Una ruta corta: estrategia → diseño → ejecución</h2>
-        <div class="process-steps">
-          <article class="step-card" data-reveal>
-            <span class="step-number">01</span>
-            <h3>Diagnóstico</h3>
-            <p>Revisamos tu oferta, tu audiencia y el punto de fricción principal.</p>
-          </article>
-          <article class="step-card" data-reveal>
-            <span class="step-number">02</span>
-            <h3>Diseño con intención</h3>
-            <p>Jerarquía, copy de soporte, estructura y CTA con visibilidad total.</p>
-          </article>
-          <article class="step-card" data-reveal>
-            <span class="step-number">03</span>
-            <h3>Construcción rápida</h3>
-            <p>Landing responsive, ligera y lista para anuncios y campañas.</p>
-          </article>
-          <article class="step-card" data-reveal>
-            <span class="step-number">04</span>
-            <h3>Optimización</h3>
-            <p>Medimos, aprendemos y aplicamos mejoras. Iteramos con foco.</p>
-          </article>
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+      <div class="container contact">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>Cuéntanos qué necesita tu negocio</h2>
+          <p class="lead">En menos de 24 horas te respondemos con una propuesta y un precio orientativo para tu caso.</p>
+          <ol class="mini-steps">
+            <li>Leemos tu mensaje el mismo día.</li>
+            <li>En menos de 24 h te mandamos la propuesta con precio orientativo.</li>
+            <li>Si encaja, cerramos el alcance en una llamada de 30 minutos.</li>
+          </ol>
+
+          <div class="card example">
+            <p class="example-title">Lo que te mandamos en 24 h se parece a esto</p>
+            <h3>Landing que capta clientes y responde sola</h3>
+            <p>Landing para tu servicio principal, con formulario que contesta al momento por WhatsApp y guarda cada contacto en una hoja de cálculo.</p>
+            <dl>
+              <div><dt>Precio orientativo</dt><dd>[PRECIO] € + IVA</dd></div>
+              <div><dt>Plazo</dt><dd>1-2 semanas</dd></div>
+              <div><dt>Pago</dt><dd>50 % al empezar, 50 % al verlo funcionando</dd></div>
+              <div><dt>Garantía</dt><dd>si no hace lo acordado por escrito, no pagas el segundo 50 %</dd></div>
+            </dl>
+          </div>
+
+          <p class="direct">¿Prefieres escribirnos directamente?</p>
+          <div class="direct-links">
+            <a class="btn btn-ghost" data-whatsapp href="#contacto">WhatsApp</a>
+            <a class="btn btn-ghost" data-email href="#contacto">[EMAIL]</a>
+          </div>
         </div>
+
+        <form class="card form" id="form" novalidate>
+          <h3>¿Cuánto costaría lo tuyo?</h3>
+          <p class="muted">Cuéntanoslo en un minuto. Se abrirá WhatsApp con tu mensaje ya escrito: solo tienes que darle a enviar.</p>
+          <label>Nombre
+            <input name="nombre" autocomplete="name" required />
+          </label>
+          <label>¿De qué se trata?
+            <select name="tipo">
+              <option>Web o landing page</option>
+              <option>Redes sociales y contenido</option>
+              <option>Automatización o chatbot con IA</option>
+              <option>Publicidad o SEO</option>
+              <option>Aún no lo sé</option>
+            </select>
+          </label>
+          <label>¿Qué necesitas? <span class="muted">(opcional)</span>
+            <textarea name="mensaje" rows="4" placeholder="Ej.: quiero que la gente pueda pedir cita desde Instagram sin tener que contestar yo"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Quiero saber cuánto costaría</button>
+          <p class="form-error" id="form-error" role="alert" hidden>Escribe tu nombre para continuar.</p>
+          <p class="legal">Sin compromiso: si no encaja, te lo decimos. Responsable: [RAZÓN SOCIAL]. Usamos tus datos solo para contestarte y puedes pedirnos que los borremos cuando quieras.</p>
+        </form>
       </div>
     </section>
-
-    <!-- AUDIENCE -->
-    <section class="section" aria-label="Para quién">
-      <div class="container">
-        <div class="section-label">Para quién</div>
-        <h2>Ideal si quieres crecer con seriedad</h2>
-        <p class="lead" style="max-width: 70ch; margin-top: 10px;">
-          Trabajamos con equipos que necesitan claridad, estética profesional y performance real.
-        </p>
-
-        <div class="audience-list" style="margin-top: 44px;">
-          <div class="audience-item">
-            <span class="icon icon-accent" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg>
-            </span>
-            <div>
-              <strong style="display:block; color: var(--color-text-primary); margin-bottom: 4px;">Empresas</strong>
-              Que necesitan presencia digital consistente y mensajería alineada.
-            </div>
-          </div>
-          <div class="audience-item">
-            <span class="icon icon-accent" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M3 12h18"/><path d="M7 6h10"/><path d="M7 18h10"/></svg>
-            </span>
-            <div>
-              <strong style="display:block; color: var(--color-text-primary); margin-bottom: 4px;">Startups</strong>
-              Que quieren acelerar conversión y optimizar anuncios.
-            </div>
-          </div>
-          <div class="audience-item">
-            <span class="icon icon-accent" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-7-11a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 6.65-7 11-7 11z"/></svg>
-            </span>
-            <div>
-              <strong style="display:block; color: var(--color-text-primary); margin-bottom: 4px;">Marcas</strong>
-              Que buscan diseño premium y experiencia fluida.
-            </div>
-          </div>
-          <div class="audience-item">
-            <span class="icon icon-accent" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
-            </span>
-            <div>
-              <strong style="display:block; color: var(--color-text-primary); margin-bottom: 4px;">Equipos</strong>
-              Que necesitan ejecutar sin perder la calidad visual.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact-section" id="contacto" aria-label="Contacto">
-      <div class="container">
-        <div class="section-label">Contacto</div>
-        <h2>¿Hacemos que tu web convierta?</h2>
-        <p class="lead" style="max-width: 72ch; margin-top: 10px;">
-          Cuéntanos tu objetivo y te devolvemos una propuesta clara con próximos pasos.
-        </p>
-
-        <div class="contact-grid">
-          <div class="contact-info">
-            <div class="contact-item">
-              <span class="icon icon-accent" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 11h8"/><path d="M8 15h5"/></svg>
-              </span>
-              <span>
-                Respuesta rápida con enfoque <span class="mono" style="color: var(--color-accent);">(24-48h)</span>
-              </span>
-            </div>
-            <div class="contact-item">
-              <span class="icon icon-accent" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M20 21H4V3h16v18z"/><path d="M7 8h10"/><path d="M7 12h6"/></svg>
-              </span>
-              <span>
-                Entregables: landing + piezas + guía de uso
-              </span>
-            </div>
-            <div class="contact-item">
-              <span class="icon icon-accent" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 2v10l8 4"/></svg>
-              </span>
-              <span>
-                Diseñado para <span class="mono" style="color: var(--color-accent);">performance</span> y mobile
-              </span>
-            </div>
-
-            <div class="about-details" style="margin-top: 8px;">
-              <div class="about-detail-item" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
-                <span class="icon icon-accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-7-11a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 6.65-7 11-7 11z"/></svg>
-                </span>
-                <div>
-                  <strong>Atención cercana</strong>
-                  <span>Sin vueltas: te decimos qué haríamos y por qué.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <form class="contact-form" onsubmit="return false" aria-label="Formulario de contacto">
-            <div class="form-group">
-              <label for="nombre">Nombre</label>
-              <input id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" required />
-            </div>
-            <div class="form-group">
-              <label for="empresa">Empresa</label>
-              <input id="empresa" name="empresa" autocomplete="organization" placeholder="Tu empresa" />
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required />
-            </div>
-            <div class="form-group">
-              <label for="objetivo">Objetivo</label>
-              <textarea id="objetivo" name="objetivo" placeholder="Ej: necesito más leads con una landing premium..." required></textarea>
-            </div>
-
-            <button class="btn-primary" type="submit">
-              <span class="icon icon-accent" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
-              </span>
-              Enviar solicitud
-            </button>
-
-            <p class="text-muted" style="font-size: 0.8125rem; margin-top: -4px;">
-              Al enviar, generamos un borrador para que el equipo te contacte (sin spam).
-            </p>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer" aria-label="Footer">
-      <div class="container">
-        <div style="display:flex; flex-direction:column; gap:10px; align-items:center;">
-          <div class="navbar-logo" style="font-size: 1.1rem;">
-            INFLU<span>WEB</span>
-          </div>
-          <p>
-            Marketing online, diseño y desarrollo web para marcas que quieren crecer.
-          </p>
-          <div style="display:flex; gap:18px; flex-wrap:wrap; justify-content:center;">
-            <a href="#servicios" class="text-muted">Servicios</a>
-            <a href="#proyectos" class="text-muted">Proyectos</a>
-            <a href="#proceso" class="text-muted">Proceso</a>
-            <a href="#contacto" class="text-muted">Contacto</a>
-          </div>
-          <p class="text-muted">
-            © <span id="year"></span> INFLUWEB. Todos los derechos reservados.
-          </p>
-        </div>
-      </div>
-    </footer>
   </main>
 
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="./kit-grafico-influweb/assets/logo-influweb-dark.svg" alt="Influweb" width="120" height="28" />
+      <nav aria-label="Pie de página">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <p class="muted">© <span id="year"></span> Influweb. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
   <script src="./script.js"></script>
-  <script>
-    // micro: set year y pequeñas mejoras de UX sin tocar lógica existente
-    document.addEventListener('DOMContentLoaded', () => {
-      const y = document.getElementById('year');
-      if (y) y.textContent = new Date().getFullYear();
-
-      // Micro-interacción: tilt suave en tarjetas
-      const cards = document.querySelectorAll('[data-tilt]');
-      cards.forEach(card => {
-        card.addEventListener('mousemove', (e) => {
-          const r = card.getBoundingClientRect();
-          const px = (e.clientX - r.left) / r.width;
-          const py = (e.clientY - r.top) / r.height;
-          const ry = (px - 0.5) * 8;
-          const rx = (0.5 - py) * 8;
-          card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
-        });
-        card.addEventListener('mouseleave', () => {
-          card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
-        });
-      });
-
-      // Fake submit para evitar navegación y dar feedback inmediato
-      const form = document.querySelector('.contact-form');
-      if (form) {
-        form.addEventListener('submit', (e) => {
-          e.preventDefault();
-        });
-        const btn = form.querySelector('button[type="submit"]');
-        if (btn) {
-          btn.addEventListener('click', () => {
-            const nombre = form.querySelector('#nombre')?.value?.trim();
-            const email = form.querySelector('#email')?.value?.trim();
-            if (!nombre || !email) return;
-            btn.textContent = '¡Listo! Te contactamos pronto';
-            setTimeout(() => {
-              btn.innerHTML = '<span class="icon icon-accent" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></span> Enviar solicitud';
-            }, 2600);
-          });
-        }
-      }
-    });
-  </script>
-
-  <script>
-    // Ajustes de accesibilidad: cerrar focus ring en tarjetas por teclado (no intrusivo)
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        const navLinks = document.querySelector('.navbar-links');
-        const hamburger = document.querySelector('.hamburger');
-        if (navLinks && navLinks.classList.contains('is-open')) {
-          navLinks.classList.remove('is-open');
-          if (hamburger) hamburger.setAttribute('aria-expanded', 'false');
-        }
-      }
-    });
-  </script>
 </body>
 </html>

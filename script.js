@@ -1,163 +1,82 @@
-/* ==========================================================================
-   INFLUWEB — Landing Premium v2
-   Script principal: Navbar, FAQ, Animaciones
-   Autor: Diego (Diseño web)
-   Fecha: 2026-11-06
-   ========================================================================== */
+// Datos de contacto: rellénalos aquí y se aplican a toda la web.
+// whatsapp: número con prefijo de país y sin espacios ni "+", p. ej. '34600123456'.
+const CONTACTO = {
+  whatsapp: '',
+  email: '',
+};
 
-document.addEventListener('DOMContentLoaded', () => {
+document.documentElement.classList.add('js');
 
-  /* ------------------------------------------------------------------------
-     1. MENÚ HAMBURGUESA (MOBILE)
-     ------------------------------------------------------------------------ */
-  const hamburger = document.querySelector('.hamburger');
-  const navLinks = document.querySelector('.navbar-links');
+const waLink = (texto) =>
+  CONTACTO.whatsapp ? `https://wa.me/${CONTACTO.whatsapp}?text=${encodeURIComponent(texto)}` : '#contacto';
 
-  if (hamburger && navLinks) {
-    hamburger.addEventListener('click', () => {
-      const isOpen = navLinks.classList.toggle('is-open');
-      hamburger.setAttribute('aria-expanded', isOpen);
-
-      // Cambiar icono del botón
-      const svg = hamburger.querySelector('svg');
-      if (svg) {
-        if (isOpen) {
-          // Icono X
-          svg.innerHTML = '<line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line><line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>';
-        } else {
-          // Icono Hamburguesa
-          svg.innerHTML = '<line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line><line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line><line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>';
-        }
-      }
-    });
-
-    // Cerrar menú al hacer clic en un enlace
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('is-open');
-        hamburger.setAttribute('aria-expanded', 'false');
-        const svg = hamburger.querySelector('svg');
-        if (svg) {
-          svg.innerHTML = '<line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line><line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line><line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>';
-        }
-      });
-    });
-  }
-
-  /* ------------------------------------------------------------------------
-     2. FAQ ACORDEÓN
-     ------------------------------------------------------------------------ */
-  const faqItems = document.querySelectorAll('.faq-item');
-
-  faqItems.forEach(item => {
-    const question = item.querySelector('.faq-question');
-    const answer = item.querySelector('.faq-answer');
-    const inner = item.querySelector('.faq-answer-inner');
-
-    if (!question || !answer || !inner) return;
-
-    question.addEventListener('click', () => {
-      const isOpen = item.classList.contains('is-open');
-
-      // Cerrar todos los demás
-      faqItems.forEach(otherItem => {
-        if (otherItem !== item && otherItem.classList.contains('is-open')) {
-          otherItem.classList.remove('is-open');
-          otherItem.querySelector('.faq-answer').style.maxHeight = '0';
-        }
-      });
-
-      // Toggle actual
-      if (isOpen) {
-        item.classList.remove('is-open');
-        answer.style.maxHeight = '0';
-      } else {
-        item.classList.add('is-open');
-        answer.style.maxHeight = inner.scrollHeight + 24 + 'px';
-      }
-    });
-  });
-
-  /* ------------------------------------------------------------------------
-     3. ANIMACIONES DE SCROLL (Intersection Observer)
-     ------------------------------------------------------------------------ */
-  const animateElements = document.querySelectorAll(
-    '.benefit-card, .build-card, .step-card, .audience-item, .about-content, .contact-grid'
-  );
-
-  // Añadir clase base para ocultar antes de animar
-  animateElements.forEach(el => {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(16px)';
-    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-  });
-
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-          observer.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.1,
-      rootMargin: '0px 0px -40px 0px'
-    });
-
-    animateElements.forEach(el => observer.observe(el));
-  } else {
-    // Fallback: mostrar todo si no hay soporte
-    animateElements.forEach(el => {
-      el.style.opacity = '1';
-      el.style.transform = 'translateY(0)';
-    });
-  }
-
-  /* ------------------------------------------------------------------------
-     4. REINICIAR ANIMACIÓN TARJETA FLUJO AL HACER SCROLL
-     ------------------------------------------------------------------------ */
-  const flowCard = document.querySelector('.flow-card');
-  if (flowCard && 'IntersectionObserver' in window) {
-    const flowRows = flowCard.querySelectorAll('.flow-row');
-
-    const flowObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          flowRows.forEach(row => {
-            row.style.animation = 'none';
-            // Forzar reflow
-            void row.offsetHeight;
-            row.style.animation = '';
-          });
-        }
-      });
-    }, { threshold: 0.3 });
-
-    flowObserver.observe(flowCard);
-  }
-
-  /* ------------------------------------------------------------------------
-     5. SMOOTH SCROLL PARA ENLACES INTERNOS
-     ------------------------------------------------------------------------ */
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-      const targetId = this.getAttribute('href');
-      if (targetId === '#') return;
-
-      const targetEl = document.querySelector(targetId);
-      if (targetEl) {
-        e.preventDefault();
-        const navHeight = document.querySelector('.navbar')?.offsetHeight || 68;
-        const targetPosition = targetEl.getBoundingClientRect().top + window.pageYOffset - navHeight - 24;
-
-        window.scrollTo({
-          top: targetPosition,
-          behavior: 'smooth'
-        });
-      }
-    });
-  });
-
+document.querySelectorAll('[data-whatsapp]').forEach((a) => {
+  a.href = waLink('Hola, vengo de la web de Influweb. Quiero comentaros un proyecto.');
+  if (CONTACTO.whatsapp) { a.target = '_blank'; a.rel = 'noopener'; }
 });
+
+document.querySelectorAll('[data-email]').forEach((a) => {
+  if (!CONTACTO.email) return;
+  a.href = `mailto:${CONTACTO.email}`;
+  a.textContent = CONTACTO.email;
+});
+
+// Menú móvil
+const toggle = document.getElementById('nav-toggle');
+const links = document.getElementById('nav-links');
+const setMenu = (open) => {
+  links.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+};
+toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+links.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
+// Borde de la barra al hacer scroll
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// Aparición de bloques al entrar en pantalla
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); io.unobserve(entry.target); }
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+// Formulario: abre WhatsApp con el mensaje ya escrito
+const form = document.getElementById('form');
+const error = document.getElementById('form-error');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const datos = new FormData(form);
+  const nombre = String(datos.get('nombre') || '').trim();
+  if (!nombre) {
+    error.textContent = 'Escribe tu nombre para continuar.';
+    error.hidden = false;
+    form.elements.nombre.focus();
+    return;
+  }
+  error.hidden = true;
+  const mensaje = String(datos.get('mensaje') || '').trim();
+  const texto = [
+    `Hola, soy ${nombre}. Vengo de la web de Influweb.`,
+    `Me interesa: ${datos.get('tipo')}.`,
+    mensaje && `Lo que necesito: ${mensaje}`,
+    '¿Me decís cuánto costaría?',
+  ].filter(Boolean).join('\n');
+
+  if (CONTACTO.whatsapp) {
+    window.open(waLink(texto), '_blank', 'noopener');
+  } else if (CONTACTO.email) {
+    window.location.href = `mailto:${CONTACTO.email}?subject=${encodeURIComponent('Propuesta Influweb')}&body=${encodeURIComponent(texto)}`;
+  } else {
+    error.textContent = 'El contacto aún no está configurado.';
+    error.hidden = false;
+  }
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
