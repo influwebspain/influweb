@@ -1,19 +1,26 @@
 // Datos de contacto: rellénalos aquí y se aplican a toda la web.
-// whatsapp: número con prefijo de país y sin espacios ni "+", p. ej. '34600123456'.
+// whatsapp: número con prefijo de país y sin espacios ni "+".
+// whatsappActivo: ponlo a true cuando el número esté operativo; mientras tanto
+// se ocultan los botones de WhatsApp y el formulario se envía por email.
 const CONTACTO = {
-  whatsapp: '',
-  email: '',
+  whatsapp: '34711546147',
+  whatsappActivo: false,
+  email: 'info@influweb.es',
 };
 
 document.documentElement.classList.add('js');
 
-const waLink = (texto) =>
-  CONTACTO.whatsapp ? `https://wa.me/${CONTACTO.whatsapp}?text=${encodeURIComponent(texto)}` : '#contacto';
+const conWhatsapp = CONTACTO.whatsappActivo && CONTACTO.whatsapp;
+const waLink = (texto) => `https://wa.me/${CONTACTO.whatsapp}?text=${encodeURIComponent(texto)}`;
 
 document.querySelectorAll('[data-whatsapp]').forEach((a) => {
+  if (!conWhatsapp) { a.hidden = true; return; }
   a.href = waLink('Hola, vengo de la web de Influweb. Quiero comentaros un proyecto.');
-  if (CONTACTO.whatsapp) { a.target = '_blank'; a.rel = 'noopener'; }
+  a.target = '_blank';
+  a.rel = 'noopener';
 });
+
+if (!conWhatsapp) document.getElementById('form-canal').textContent = 'tu correo';
 
 document.querySelectorAll('[data-email]').forEach((a) => {
   if (!CONTACTO.email) return;
@@ -69,7 +76,7 @@ form.addEventListener('submit', (e) => {
     '¿Me decís cuánto costaría?',
   ].filter(Boolean).join('\n');
 
-  if (CONTACTO.whatsapp) {
+  if (conWhatsapp) {
     window.open(waLink(texto), '_blank', 'noopener');
   } else if (CONTACTO.email) {
     window.location.href = `mailto:${CONTACTO.email}?subject=${encodeURIComponent('Propuesta Influweb')}&body=${encodeURIComponent(texto)}`;
