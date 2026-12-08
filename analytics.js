@@ -2,7 +2,7 @@
 // lo que esté vacío no se carga. Las herramientas de Google y Clarity solo se
 // activan si el visitante acepta las cookies (modo de consentimiento v2).
 const MEDICION = {
-  ga4: '',              // Google Analytics 4, p. ej. 'G-XXXXXXXXXX'
+  ga4: 'G-1C3GMFB93Y',              // Google Analytics 4, p. ej. 'G-XXXXXXXXXX'
   googleAds: '',        // Google Ads, p. ej. 'AW-123456789'
   googleAdsLead: '',    // etiqueta de la conversión "contacto", p. ej. 'AbC-D_efG-h12_34-567'
   clarity: 'zpwq8nfbit',        // Microsoft Clarity (mapas de calor), p. ej. 'abcd1234ef'
