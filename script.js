@@ -9,7 +9,7 @@ const CONTACTO = {
   whatsapp: '34711546147',
   whatsappActivo: false,
   email: 'info@influweb.es',
-  web3forms: '',
+  web3forms: 'b4880f82-9102-40cc-8a1c-dcae11e53dc6',
 };
 
 const medir = (evento, datos) => window.medir?.(evento, datos);
