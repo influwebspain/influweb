@@ -186,6 +186,12 @@ p { margin: 0 0 1em; }
 .footer nav a { color: var(--text-2); font-size: .92rem; }
 .footer p { margin: 0; font-size: .85rem; }
 
+.legal-page { max-width: 760px; padding: 72px 0 96px; }
+.legal-page h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); }
+.legal-page h2 { font-size: 1.3rem; max-width: none; margin-top: 2.2em; }
+.legal-page strong { color: var(--text); }
+.legal-page ul { padding-left: 20px; }
+
 /* Aparición al hacer scroll (solo si hay JS) */
 .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .js .reveal.visible { opacity: 1; transform: none; }
