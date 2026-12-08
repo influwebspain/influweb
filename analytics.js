@@ -69,7 +69,7 @@ const MEDICION = {
     el.setAttribute('aria-label', 'Preferencias de cookies');
     el.innerHTML = `
       <p>Usamos cookies de medición para saber qué partes de la web funcionan y cuáles no, y para medir nuestros anuncios.
-      Si las rechazas, la web funciona igual. <a href="${raiz}privacidad/#cookies">Más información</a></p>
+      Si las rechazas, la web funciona igual. <a href="${raiz}privacidad/#cookies">Política de cookies</a></p>
       <div class="cookies-actions">
         <button type="button" class="btn btn-ghost btn-sm" data-cookies="denied">Rechazar</button>
         <button type="button" class="btn btn-primary btn-sm" data-cookies="granted">Aceptar</button>
