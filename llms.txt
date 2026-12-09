@@ -9,6 +9,14 @@
 - [Automatización e IA](https://influweb.es/automatizacion-ia/): automatización de tareas y chatbots con IA que derivan a una persona cuando no saben.
 - [Publicidad y SEO](https://influweb.es/publicidad-seo/): posicionamiento en Google y campañas en Google Ads y Meta, con medición de cada contacto.
 
+## Por sector y recursos
+
+- [Diseño web en Valencia](https://influweb.es/diseno-web-valencia/): webs y landing pages para negocios locales de Valencia y toda España.
+- [Clínicas dentales](https://influweb.es/clinicas-dentales/): webs y automatización para clínicas dentales.
+- [Alquiler de coches](https://influweb.es/alquiler-de-coches/): webs y automatización para empresas de alquiler de coches.
+- [Animación y eventos](https://influweb.es/animacion-y-eventos/): webs para empresas de animación turística y eventos.
+- [Recursos](https://influweb.es/recursos/): guías sobre precio de una web y automatizaciones para negocios locales.
+
 ## Contacto
 
 - Web: https://influweb.es/
