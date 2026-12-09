@@ -48,7 +48,7 @@ Ruta: Herramientas para la empresa → Respuestas rápidas. Se usan escribiendo 
 | `/pago` | Pagas el 50 % al empezar y el 50 % cuando lo ves funcionando. Si al entregarlo no hace lo acordado por escrito, no pagas el segundo 50 %. |
 | `/tuyo` | El dominio, la web y las cuentas quedan a tu nombre. No dependes de nosotros. |
 | `/llamada` | Si encaja, cerramos alcance, plazos y precio fijo en una llamada de 30 minutos. ¿Qué día y hora te va bien? |
-| `/resena` | Si estás contento con el resultado, nos ayuda mucho una reseña en Google: [enlace de reseñas de la ficha]. ¡Gracias! |
+| `/resena` | Si estás contento con el resultado, nos ayuda mucho una reseña en Google: https://g.page/r/CblL0XME2fVWEBM/review. ¡Gracias! |
 
 Todas repiten lo que ya dice la web: no añadas promesas nuevas.
 

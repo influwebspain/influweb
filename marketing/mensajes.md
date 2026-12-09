@@ -4,7 +4,7 @@ Sustituye lo que va entre [corchetes]. Antes de enviar cualquier cosa, revisa qu
 
 ## 1. Pedir una reseña a un cliente
 **WhatsApp o correo**
-> Hola [nombre], ¿qué tal? Estamos empezando a darle visibilidad a Influweb en Google y una reseña tuya nos ayudaría muchísimo. Si te parece bien, solo son 2 minutos: [enlace directo de la ficha]. Cuéntanos con tus palabras cómo ha ido la colaboración. ¡Mil gracias!
+> Hola [nombre], ¿qué tal? Estamos empezando a darle visibilidad a Influweb en Google y una reseña tuya nos ayudaría muchísimo. Si te parece bien, solo son 2 minutos: https://g.page/r/CblL0XME2fVWEBM/review. Cuéntanos con tus palabras cómo ha ido la colaboración. ¡Mil gracias!
 
 Consejos: pídelo justo después de una entrega o de una buena noticia; no dictes el texto ni ofrezcas nada a cambio.
 
@@ -30,4 +30,4 @@ Reglas: máximo 2 mensajes por negocio; si no contestan, no insistas; no envíes
 > Muchas gracias, [nombre], por tus palabras y por confiar en Influweb. Nos alegra que [lo que haya dicho] y seguimos a tu disposición para lo que necesites.
 
 ## 5. Mensaje al cerrar un proyecto (pide la reseña con el enlace)
-> Ya está todo funcionando. Si estás contento con el resultado, nos ayudaría mucho una reseña corta en Google: [enlace]. Y recuerda que cualquier ajuste después de la entrega lo hacemos nosotros.
+> Ya está todo funcionando. Si estás contento con el resultado, nos ayudaría mucho una reseña corta en Google: https://g.page/r/CblL0XME2fVWEBM/review. Y recuerda que cualquier ajuste después de la entrega lo hacemos nosotros.
