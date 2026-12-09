@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{TITULO_PAG}}</title>
+  <meta name="description" content="{{DESC}}" />
+  <meta name="theme-color" content="#070a18" />
+  <link rel="canonical" href="{{URL}}" />
+  <link rel="icon" href="{{P}}kit-grafico-influweb/assets/icon-influweb.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="{{P}}apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Influweb" />
+  <meta property="og:url" content="{{URL}}" />
+  <meta property="og:title" content="{{TITULO_PAG}}" />
+  <meta property="og:description" content="{{DESC}}" />
+  <meta property="og:image" content="https://influweb.es/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{{LD}}
+  </script>
+  <link rel="preload" href="{{P}}fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="{{P}}fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="{{P}}styles.css?v=0" />
+  <script defer src="{{P}}analytics.js?v=0"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <header class="nav scrolled">
+    <div class="container nav-inner">
+      <a class="logo" href="{{P}}" aria-label="Influweb, inicio">
+        <img class="logo-icon" src="{{P}}kit-grafico-influweb/assets/icon-influweb.svg" alt="" width="34" height="34" /><span class="logo-text">Influ<b>web</b></span>
+      </a>
+      <a class="btn btn-primary btn-sm" href="{{P}}#contacto">Propuesta gratis</a>
+    </div>
+  </header>
+
+  <main class="container svc">
+    <nav class="crumbs" aria-label="Migas de pan"><a href="{{P}}">Inicio</a> <span aria-hidden="true">/</span> <a href="{{P}}recursos/">Recursos</a> <span aria-hidden="true">/</span> {{NOMBRE}}</nav>
+    <h1>{{H1}}</h1>
+    <p class="lead">TODO: introducción en 2-3 frases: qué duda resuelve esta guía.</p>
+
+    <h2>TODO: primer apartado</h2>
+    <p>TODO: contenido útil y verificable. Sin cifras de mercado inventadas.</p>
+
+    <h2>TODO: segundo apartado</h2>
+    <p>TODO: contenido.</p>
+
+    <div class="card cta-box">
+      <h2>¿Quieres que lo hagamos por ti?</h2>
+      <p>Cuéntanos tu caso y en menos de 24 horas te mandamos una propuesta con precio orientativo. Sin compromiso.</p>
+      <a class="btn btn-primary" href="{{P}}#contacto">Pedir propuesta gratis</a>
+    </div>
+    <p class="muted">Última actualización: {{FECHA}}.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo logo-foot"><img class="logo-icon" src="{{P}}kit-grafico-influweb/assets/icon-influweb.svg" alt="" width="30" height="30" /><span class="logo-text">Influ<b>web</b></span></span>
+      <!-- pie -->
+      <nav aria-label="Pie de página"></nav>
+      <!-- /pie -->
+      <p class="muted">© 2026 Influweb · Valencia, en remoto · <a href="mailto:info@influweb.es">info@influweb.es</a></p>
+    </div>
+  </footer>
+</body>
+</html>

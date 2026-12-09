@@ -1,0 +1,69 @@
+{
+  "dominio": "https://influweb.es",
+  "pie": [
+    {
+      "titulo": "Servicios",
+      "enlaces": [
+        { "titulo": "Diseño web y landing pages", "ruta": "diseno-web" },
+        { "titulo": "Redes sociales y contenido", "ruta": "redes-sociales" },
+        { "titulo": "Automatización e IA", "ruta": "automatizacion-ia" },
+        { "titulo": "Publicidad y SEO", "ruta": "publicidad-seo" },
+        { "titulo": "Diseño web en Valencia", "ruta": "diseno-web-valencia" }
+      ]
+    },
+    {
+      "titulo": "Sectores",
+      "origen": "sectores",
+      "max": 4,
+      "todos": { "titulo": "Todos los sectores", "ruta": "sectores" }
+    },
+    {
+      "titulo": "Estudio",
+      "enlaces": [
+        { "titulo": "Sobre nosotros", "ruta": "sobre-nosotros" },
+        { "titulo": "Recursos", "ruta": "recursos" },
+        { "titulo": "Contacto", "ruta": "", "ancla": "#contacto" }
+      ]
+    },
+    {
+      "titulo": "Legal",
+      "enlaces": [
+        { "titulo": "Aviso legal", "ruta": "aviso-legal" },
+        { "titulo": "Privacidad", "ruta": "privacidad" }
+      ],
+      "cookies": true
+    }
+  ],
+  "sectores": [
+    {
+      "ruta": "clinicas-dentales",
+      "nombre": "Clínicas dentales",
+      "titulo": "Web y automatización para clínicas dentales",
+      "descripcion": "Webs que facilitan pedir cita y automatización de avisos y recordatorios."
+    },
+    {
+      "ruta": "alquiler-de-coches",
+      "nombre": "Alquiler de coches",
+      "titulo": "Web y automatización para alquiler de coches",
+      "descripcion": "Fichas claras, solicitudes bien medidas y respuesta rápida al cliente."
+    },
+    {
+      "ruta": "animacion-y-eventos",
+      "nombre": "Animación y eventos",
+      "titulo": "Web para empresas de animación turística y eventos",
+      "descripcion": "Servicios claros, galería de trabajos y solicitud de presupuesto."
+    }
+  ],
+  "recursos": [
+    {
+      "ruta": "recursos/que-cuesta-una-web-para-una-pyme",
+      "titulo": "De qué depende el precio de una web para una pyme",
+      "descripcion": "Qué factores cambian el precio y qué preguntar para comparar presupuestos."
+    },
+    {
+      "ruta": "recursos/automatizaciones-para-negocios-locales",
+      "titulo": "5 automatizaciones útiles para un negocio local",
+      "descripcion": "Contactos, avisos, recordatorios y reseñas sin hacerlo a mano."
+    }
+  ]
+}
