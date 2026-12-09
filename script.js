@@ -6,7 +6,7 @@
 // en el CRM, te avisa por correo y envía la confirmación al visitante.
 const CONTACTO = {
   whatsapp: '34711546147',
-  whatsappActivo: false,
+  whatsappActivo: true,
   email: 'info@influweb.es',
   crm: 'https://influweb-panel.vercel.app/api/contacto',
 };
